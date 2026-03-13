@@ -1,15 +1,13 @@
-Welcome to your new TanStack Start app! 
+# Welcome to my personal website!!
 
-# Getting Started
-
-To run this application:
+## Running this application:
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-# Building For Production
+## Building For Production
 
 To build this application for production:
 
@@ -17,7 +15,7 @@ To build this application for production:
 pnpm build
 ```
 
-## Testing
+### Testing
 
 This project uses [Vitest](https://vitest.dev/) for testing. You can run the tests with:
 
@@ -25,7 +23,9 @@ This project uses [Vitest](https://vitest.dev/) for testing. You can run the tes
 pnpm test
 ```
 
-## Styling
+---
+
+### Styling
 
 This project uses [Tailwind CSS](https://tailwindcss.com/) for styling.
 
@@ -38,8 +38,7 @@ If you prefer not to use Tailwind CSS:
 3. Remove `tailwindcss()` from the plugins array in `vite.config.ts`
 4. Uninstall the packages: `pnpm add @tailwindcss/vite tailwindcss --dev`
 
-## Linting & Formatting
-
+### Linting & Formatting
 
 This project uses [eslint](https://eslint.org/) and [prettier](https://prettier.io/) for linting and formatting. Eslint is configured using [tanstack/eslint-config](https://tanstack.com/config/latest/docs/eslint). The following scripts are available:
 
@@ -49,9 +48,7 @@ pnpm format
 pnpm check
 ```
 
-
-
-## Routing
+### Routing
 
 This project uses [TanStack Router](https://tanstack.com/router) with file-based routing. Routes are managed as files in `src/routes`.
 
@@ -68,7 +65,7 @@ Now that you have two routes you can use a `Link` component to navigate between 
 To use SPA (Single Page Application) navigation you will need to import the `Link` component from `@tanstack/react-router`.
 
 ```tsx
-import { Link } from "@tanstack/react-router";
+import { Link } from '@tanstack/react-router'
 ```
 
 Then anywhere in your JSX you can use it like so:
@@ -136,11 +133,11 @@ const getServerTime = createServerFn({
 // Use in a component
 function MyComponent() {
   const [time, setTime] = useState('')
-  
+
   useEffect(() => {
     getServerTime().then(setTime)
   }, [])
-  
+
   return <div>Server time: {time}</div>
 }
 ```
