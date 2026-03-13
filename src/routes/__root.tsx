@@ -13,7 +13,7 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Andy Dakin | Senior Software Engineer & UI/UX Designer',
+        title: 'Andy Dakin | Senior Developer & UI/UX Designer',
       },
     ],
     links: [
